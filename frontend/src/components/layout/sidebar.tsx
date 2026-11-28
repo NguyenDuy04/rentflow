@@ -39,7 +39,7 @@ export function Sidebar(
   const tenantItems = [{ href: "/tenant", label: t("tenantPortal"), icon: House }];
   const NAV_ITEMS = user?.role === "tenant" ? tenantItems : user?.role === "staff" ? staffItems : ownerItems;
   return (
-    <div className={cn("flex h-full flex-col bg-primary text-primary-foreground", className)}>
+    <div className={cn("flex min-h-screen flex-col bg-primary text-primary-foreground", className)}>
       <div className="flex h-16 items-center gap-2 px-5">
         <Image src="/logo/rentflow__logo.svg" alt="logo_avatar" width={32} height={32} className="rounded-md bg-white p-0.5" loading="lazy" aria-hidden="true" />
         <span className="text-lg font-semibold tracking-tight"> {t("brand")} </span>
